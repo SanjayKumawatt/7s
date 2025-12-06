@@ -9,21 +9,21 @@ import img3 from "../assets/hero/img3.avif";
 const heroContent = [
   {
     title: "Deploy",
-    description: "Happy to announce that 7SCRIPT TECHNOLOGIES is an Official AWS Partner now. We provide scalable cloud solutions.",
+    description: "",
     image: img1, // AWS/Cloud placeholder
     color: "text-blue-500", // Glow color for this slide
     glow: "shadow-blue-500/50"
   },
   {
     title: "Design",
-    description: "We craft intuitive and stunning user interfaces that engage your audience and elevate your brand identity.",
+    description: "",
     image: img2, // Design placeholder
     color: "text-purple-500",
     glow: "shadow-purple-500/50"
   },
   {
     title: "Develop",
-    description: "Building robust, secure, and scalable software solutions tailored specifically to your business needs.",
+    description: "",
     image: img3, // Coding placeholder
     color: "text-green-500",
     glow: "shadow-green-500/50"
